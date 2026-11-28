@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this research proposal and repository if you reference its contents."
+title: "BuscaBoi Biometric Research: Lightweight Neural Networks for Bovine Muzzle Identification"
+type: software
+authors:
+  - family-names: "Silva Belmont"
+    given-names: "Jacques Yves"
+repository-code: "https://github.com/jacquesbelmont/buscaboi-biometric-research"
+abstract: "Research proposal investigating robustness and computational efficiency of lightweight neural networks for bovine muzzle biometrics. Experimental software and validated results are not yet available."
+keywords:
+  - bovine biometrics
+  - MobileNetV3
+  - computer vision
+  - deep metric learning
+  - mobile inference
