@@ -1,46 +1,62 @@
-# BuscaBoi — Biometric Research
+# BuscaBoi | Mobile Bovine Biometric Research
 
-Academic research on lightweight neural networks for robust bovine muzzle biometric identification on mobile devices.
+**Research proposal · Computer vision · MobileNetV3 · Metric learning · Animal identification**
 
-**Autor proponente / Research proposer:** Jacques Yves Silva Belmont  
-**Status:** proposta de investigação experimental / research proposal (work in progress). No validated experimental results yet.
+Research proposer: **Jacques Yves Silva Belmont**. Status: experimental research proposal, work in progress. No validated results, published paper, DOI or institutional affiliation is claimed.
 
-## Objetivo / Research objective
+## Research objective
 
-Investigar a adaptação da MobileNetV3 para produzir representações biométricas discriminativas de bovinos, avaliando robustez a variações de iluminação, pose e distância, generalização a animais não vistos no treinamento e eficiência computacional em dispositivos móveis.
+Investigate whether lightweight MobileNetV3 adaptations can produce discriminative bovine muzzle embeddings suitable for on-device identification. The proposed evaluation considers lighting, pose and capture distance, generalization to unseen animals, and computational efficiency on mobile devices.
 
-Investigate adaptations of MobileNetV3 for discriminative bovine muzzle embeddings, evaluating robustness to capture conditions, generalization to unseen identities and on-device computational efficiency.
+## Proposed research workflow
 
-## Documentação científica
-
-- [Proposta, resumo e introdução](paper/proposta.md)
-- [Referências iniciais](literature/referencias.md)
-- [Protocolo experimental](experiments/protocolo.md)
-- [Dados e governança](datasets/README.md)
-- [Plano de inferência móvel](mobile/ios/README.md)
-- [Roadmap](ROADMAP.md)
-- [Política de publicação e reprodução](RESEARCH_POLICY.md)
-
-## Estrutura experimental
-
-```
-paper/                  Manuscrito e proposta
-literature/             Literatura e fichamentos
-datasets/               Protocolos e documentação de dados
-src/preprocessing/      Processamento de imagens
-src/models/             Arquiteturas de referência
-src/metric_learning/    Aprendizagem de representações
-src/training/           Treinamento
-src/evaluation/         Métricas biométricas
-experiments/            Protocolo e configurações
-benchmarks/             Desempenho móvel
-mobile/ios/             Inferência experimental
-tests/                  Testes
-results/                Resultados verificáveis
+```mermaid
+flowchart LR
+ A[Image capture] --> B[Preprocessing]
+ B --> C[Lightweight neural network]
+ C --> D[Metric learning embeddings]
+ D --> E[Identity evaluation]
+ D --> F[Mobile inference benchmark]
 ```
 
-O BuscaBoi é o ambiente de aplicação experimental. O repositório acadêmico é independente do produto comercial e não contém código proprietário, dados privados ou pesos redistribuídos. A estrutura inicial documenta a proposta; não constitui um software biométrico validado, artigo publicado ou vínculo institucional.
+The diagram represents the planned experimental design, not a validated deployed system.
 
-## Citação
+## Research documentation
 
-O arquivo [CITATION.cff](CITATION.cff) identifica o proponente e a proposta. Nenhum DOI foi atribuído a este projeto nesta etapa. A licença de futuros componentes será definida após revisão de titularidade e dependências.
+| Resource | Purpose |
+|---|---|
+| [Proposal](paper/proposta.md) | Research question, abstract and introduction |
+| [Literature](literature/referencias.md) | Initial references |
+| [Protocol](experiments/protocolo.md) | Experimental design |
+| [Dataset governance](datasets/README.md) | Data handling and documentation |
+| [iOS inference plan](mobile/ios/README.md) | Mobile deployment experiments |
+| [Roadmap](ROADMAP.md) | Planned milestones |
+| [Research policy](RESEARCH_POLICY.md) | Publication and reproducibility |
+
+## Repository structure
+
+```text
+paper/                 Manuscript and proposal
+literature/            References
+datasets/              Data protocols
+src/preprocessing/     Image processing
+src/models/            Reference architectures
+src/metric_learning/   Representation learning
+src/training/          Training
+src/evaluation/        Biometric metrics
+experiments/           Protocols and configurations
+benchmarks/            Mobile performance
+mobile/ios/            Experimental inference
+tests/                 Tests
+results/               Verifiable results
+```
+
+## Reproducibility and scope
+
+Review the experimental protocol and dataset policy before attempting reproduction. The research repository is separate from the commercial BuscaBoi product and does not contain proprietary product code, private datasets or redistributed weights. The structure is not evidence of biometric accuracy.
+
+## Citation and license
+
+Use [CITATION.cff](CITATION.cff) to cite the proposal. Licensing of future components remains subject to ownership and dependency review, as stated in the research policy. No open-source license is implied.
+
+[Researcher's GitHub profile](https://github.com/jacquesbelmont)
